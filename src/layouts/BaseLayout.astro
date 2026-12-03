@@ -48,6 +48,7 @@ const canonicalURL: string | undefined = Astro.site
     <title>{pageTitle}</title>
     {canonicalURL ? <link rel="canonical" href={canonicalURL} /> : null}
     {canonicalURL && <meta property="og:url" content={canonicalURL} />}
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
   <body>
     <a href="#main-content" class="skip-link">
